@@ -23,7 +23,7 @@ title: "literal and common core properties: details"
 
 The `:literal` and `:common` core properties establish a set of defaults for speaking every MathML element that MathML intent generators can assume and that AT should implement. That does not mean that the exact words are specified, only that AT chooses words that convey the default meaning. For example: `msup` is spoken as "super" or "superscript" or some similar words and not "power" if that element or some ancestor includes the `:literal` property.
 
-The exact words may depend upon both the audience and the children of node. Some examples for $x^2$ if msup or some ancestor has the `:literal` property:
+The exact words may depend upon both the audience and the children of node. Some examples for <math><msup><mi>x<.mi><mn>2</mn></msup></math> if msup or some ancestor has the `:literal` property:
 
 * "x super 2"
 * "x superscript 2 end superscript"
@@ -54,7 +54,7 @@ The default meanings and special cases for all the MathML elements are:
 * `merror` -- indicates there is an error and speaks the contents
 * `mfenced` -- should speak the same as the equivalent `mrow` notation
 * `menclose` -- should indicate the notation attributes along with the contents. For example, "box around _arg_" or "line under _arg_"
-* `msup` -- _arg1_ "superscript" _arg2_. The exceptions are when the superscript is a [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case "superscript" is _not_ spoken (e.g, $x^\prime$ is spoken "x prime"). See below for a list of pseudo-script characters.
+* `msup` -- _arg1_ "superscript" _arg2_. The exceptions are when the superscript is a [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case "superscript" is _not_ spoken (e.g, <math><msup><mi>x</mi><mo>'</mo></msup></math> is spoken "x prime"). See below for a list of pseudo-script characters.
 * `msub` -- _arg1_ "subscript" _arg2_.
 * `msubsup` -- _arg1_ "subscript" _arg2_"and superscript" _arg3_. As with `msup`, exceptions are made when the superscript is a [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts).
 
@@ -90,7 +90,7 @@ The default meanings and special cases for all the MathML elements are:
 * `msup` -- should assume that the notation is a power with the following special cases
   * the power is '2' or '3'
   * the power is '-1' and this is a [trig function](#trig) or log function
-  * the power is one of the [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case the superscript is _not_ spoken (e.g, $x^\prime$ is spoken "x prime")
+  * the power is one of the [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case the superscript is _not_ spoken (e.g, <math><msup><mi>x</mi><mo>'</mo></msup></math> is spoken "x prime")
   * the base is one of the [named sets](#namedsets-ℂ-ℕ-ℚ-ℝ-and-ℤ)
 * `msub` -- indicates a subscript. Special cases:
   * the base is "log" or "lg"
@@ -110,7 +110,7 @@ Special cases:
   * the base is a large operator (speak using "from" and "to" -- [see below](#large-operators))
 * `mmultiscripts` --  indicates the scripts
 * `mtable`/`mtr`/`mlabeledtr`/`mtd` -- say something appropriate for tables, making it clear which row and column each entry is in. Special cases:
-  * $1 \times n$ and $n \times 1$  tables might have specialized speech
+  * <math><mn>1</mn><mo>×</mo><mi>n</mi></math> and <math><mi>n</mi><mo>×</mo><mn>1</mn></math>  tables might have specialized speech
   * small tables with simple entries might have specialized speech
 * elementary math elements (`mstack`/`mlongdiv`/`msgroup`/`msrow`/`mscarries`/`mscarry`) -- say something appropriate. This might be something like "math stack 323 plus 61 horizontal line 384"
 * `maction` -- speaks the selected child with maybe some indication of the action
@@ -127,13 +127,13 @@ Other languages may add localized versions to this list.
 
 If these names are encountered, they typically are expanded to their full name: "csc" would be "co-secant" in English; "sinh" would be "hyperbolic sine", etc.
 
-As noted above, a trig function raised to a "-1" power should have special speech. For example, $sin^{-1} x$ might be spoken as "inverse sine of x", "arc sine of x", or "sine inverse of x".
+As noted above, a trig function raised to a "−1" power should have special speech. For example, <math><msup><mi>sin</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></math> might be spoken as "inverse sine of x", "arc sine of x", or "sine inverse of x".
 
 #### NamedSets: ℂ, ℕ, ℚ, ℝ, and ℤ  
 
 These are spoken in a special way, although maybe that is just the default way to speak those Unicode characters.
 
-However, adding subscripts and superscripts of various types (e.g., $\mathbb {Z}^2$,  $\mathbb {Z}^+$, and $\mathbb {Z}_2$) often have specialized speech such as "Z 2".
+However, adding subscripts and superscripts of various types (e.g., <math><msup><mi>ℤ</mi><mn>2</mn></msup></math>,  <math><msup><mi>ℤ</mi><mo>+</mo></msup></math>, and <math><msub><mi>ℤ</mi><mn>2</mn></msub></math>) often have specialized speech such as "Z 2".
 
 
 ## `legacy` property
