@@ -1353,12 +1353,12 @@ concepts:
   - concept: unit-vector
     subject-area: Linear Algebra
     arity: 1
-    arguments: [$a1]
+    arguments: [$v]
     property: prefix
-    comments:
-      - "Example: <math><mover><mi>x</mi><mo>^</mo></mover></math>"
     speech:
-      en: "unit vector x"
+      en: "unit vector $v"
+    mathml:
+      - "<math><mover intent='unit-vector($v)'><mi arg='v'>v</mi><mo>^</mo></mover></math>"
 
   - concept: identity-matrix
     subject-area: Linear Algebra
