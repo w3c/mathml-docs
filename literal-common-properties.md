@@ -95,8 +95,8 @@ The default meanings and special cases for all the MathML elements are:
 * `msub` -- indicates a subscript. Special cases:
   * the base is "log" or "lg"
   * the base is one of the [named sets](#namedsets-ℂ-ℕ-ℚ-ℝ-and-ℤ)
-  * the base is a large operator (either because it is an `mo` that has an explicit or default [largeop attribute](https://w3c.github.io/mathml/#presm_mo_dict_attrs) or because it has the [`:largeop` intent property](https://w3c.github.io/mathml-docs/intent-core-properties/#prop-largeop))
-* `msubsup` -- indicates a subscripted variable raised a power with the same special cases as `msup` and `msubsup`. This includes (read the same as for munderover) 
+  * the base is a large operator (either because it is an `mo` that has an explicit or default [largeop attribute](https://w3c.github.io/mathml/#presm_mo_dict_attrs) or because it has the [`:largeop` intent property](https://w3c.github.io/mathml-docs/intent-core-properties/#p<rop-largeop))
+* `msubsup` -- indicates a subscripted variable raised a power with the same special cases as `msup` and `msubsup`. This includes (read the same as for `munderover`) 
   * the base is a large operator
 * `mover` -- indicates that the second argument is over the first.
 Special cases:
@@ -106,7 +106,7 @@ Special cases:
   * the base is a large operator
   * the base is "lim",  "limit", "liminf", or "limsup"
 * `munderover` -- indicates there is content above and below the base. Special case:
-  * those listed for mover
+  * those listed for `mover`
   * the base is a large operator (speak using "from" and "to" -- [see below](#large-operators))
 * `mmultiscripts` --  indicates the scripts
 * `mtable`/`mtr`/`mlabeledtr`/`mtd` -- say something appropriate for tables, making it clear which row and column each entry is in. Special cases:
