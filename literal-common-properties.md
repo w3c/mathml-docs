@@ -54,7 +54,7 @@ The default meanings and special cases for all the MathML elements are:
 * `merror` -- indicates there is an error and speaks the contents
 * `mfenced` -- should speak the same as the equivalent `mrow` notation
 * `menclose` -- should indicate the notation attributes along with the contents. For example, "box around _arg_" or "line under _arg_"
-* `msup` -- _arg1_ "superscript" _arg2_. The exceptions are when the superscript is a [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case "superscript" is _not_ spoken (e.g, <math><msup><mi>x</mi><mo>'</mo></msup></math> is spoken "x prime"). See below for a list of pseudo-script characters.
+* `msup` -- _arg1_ "superscript" _arg2_. The exceptions are when the superscript is a [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case "superscript" is _not_ spoken (e.g, <math><msup><mi>x</mi><mo>′</mo></msup></math> is spoken "x prime"). See below for a list of pseudo-script characters.
 * `msub` -- _arg1_ "subscript" _arg2_.
 * `msubsup` -- _arg1_ "subscript" _arg2_"and superscript" _arg3_. As with `msup`, exceptions are made when the superscript is a [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts).
 
@@ -90,7 +90,7 @@ The default meanings and special cases for all the MathML elements are:
 * `msup` -- should assume that the notation is a power with the following special cases
   * the power is '2' or '3'
   * the power is '-1' and this is a [trig function](#trig) or log function
-  * the power is one of the [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case the superscript is _not_ spoken (e.g, <math><msup><mi>x</mi><mo>'</mo></msup></math> is spoken "x prime")
+  * the power is one of the [pseudo-script character](https://w3c.github.io/mathml/#chars_pseudo-scripts), in which case the superscript is _not_ spoken (e.g, <math><msup><mi>x</mi><mo>′</mo></msup></math> is spoken "x prime")
   * the base is one of the [named sets](#namedsets-ℂ-ℕ-ℚ-ℝ-and-ℤ)
 * `msub` -- indicates a subscript. Special cases:
   * the base is "log" or "lg"
