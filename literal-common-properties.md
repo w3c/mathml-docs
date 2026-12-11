@@ -110,7 +110,7 @@ Special cases:
   * the base is a large operator (speak using "from" and "to" -- [see below](#large-operators))
 * `mmultiscripts` --  indicates the scripts
 * `mtable`/`mtr`/`mlabeledtr`/`mtd` -- say something appropriate for tables, making it clear which row and column each entry is in. Special cases:
-  * <math><mn>1</mn><mo>×</mo><mi>n</mi></math> and <math><mi>n</mi><mo>×</mo><mn>1</mn></math>  tables might have specialized speech
+  * <math><mn>1</mn><mo>×</mo><mi>n</mi></math> and <math><mi>n</mi><mo>×</mo><mn>1</mn></math>  tables might have specialized speech
   * small tables with simple entries might have specialized speech
 * elementary math elements (`mstack`/`mlongdiv`/`msgroup`/`msrow`/`mscarries`/`mscarry`) -- say something appropriate. This might be something like "math stack 323 plus 61 horizontal line 384"
 * `maction` -- speaks the selected child with maybe some indication of the action
